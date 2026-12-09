@@ -1,4 +1,16 @@
+<div align="center">
+
+<img src="docs/banner.svg" alt="VoidBright" width="100%">
+
 # VoidBright
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-4f8cff?style=for-the-badge)](LICENSE)
+[![Rust](https://img.shields.io/badge/Rust-2021-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+[![GTK4](https://img.shields.io/badge/GTK-4-4A90D9?style=for-the-badge&logo=gtk&logoColor=white)](https://gtk.org/)
+[![libadwaita](https://img.shields.io/badge/libadwaita-1.4%2B-8b7cff?style=for-the-badge)](https://gnome.pages.gitlab.gnome.org/libadwaita/)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20%C2%B7%20Wayland-f5c518?style=for-the-badge&logo=linux&logoColor=black)](#)
+
+</div>
 
 GTK4 + libadwaita front-end for [nvibrant](https://github.com/Tremeschin/nvibrant).
 
