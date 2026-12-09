@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Сочность экрана
+Name[en]=Screen Vibrance
+Comment=Насыщенность цвета NVIDIA (nvibrant)
+Comment[en]=NVIDIA digital vibrance (nvibrant)
+Exec=nvibrant-launcher
+Icon=nvibrant-launcher
+Terminal=false
+Categories=Settings;
+Keywords=vibrance;saturation;color;nvidia;wayland;
