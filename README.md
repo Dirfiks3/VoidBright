@@ -19,6 +19,9 @@ nvidia-settings doesn't expose it. nvibrant does the actual work by calling into
 the NVIDIA driver through `/dev/nvidia-modeset`; VoidBright just drives it, gives
 you a GUI, and remembers your settings.
 
+**Wayland only.** This is built for a Wayland session (GNOME on Wayland with the
+NVIDIA driver). It does not use X11 and does not fall back to nvidia-settings.
+
 ## Features
 
 - Saturation slider from -1024 to 1023, with the current value and percentage,
@@ -36,6 +39,33 @@ you a GUI, and remembers your settings.
   - Debian/Ubuntu: `sudo apt install libgtk-4-dev libadwaita-1-dev`
 - [nvibrant](https://github.com/Tremeschin/nvibrant), for example
   `pipx install nvibrant`.
+
+## Install from a release
+
+Grab the asset for your system from the
+[releases page](https://github.com/Dirfiks3/VoidBright/releases).
+
+Fedora (RPM):
+
+```
+sudo dnf install ./nvibrant-launcher-0.3.0-1.fc45.x86_64.rpm
+```
+
+Debian / Ubuntu (DEB):
+
+```
+sudo apt install ./nvibrant-launcher_0.3.0_amd64.deb
+```
+
+AppImage (any distro, no install):
+
+```
+chmod +x VoidBright-0.3.0-x86_64.AppImage
+./VoidBright-0.3.0-x86_64.AppImage
+```
+
+All three need [`nvibrant`](https://github.com/Tremeschin/nvibrant) in `PATH`, for
+example `pipx install nvibrant`.
 
 ## Build and run
 

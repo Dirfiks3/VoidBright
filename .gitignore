@@ -2,3 +2,4 @@
 *.rpm
 *.tar.gz
 .DS_Store
+dist/
